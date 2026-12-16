@@ -1,0 +1,17 @@
+# JupyterLab
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_ystore.db
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Veri dosyası repoya konmuyor, README'deki bağlantıdan indirilir
+aac_shelter_outcomes.csv
