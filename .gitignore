@@ -15,3 +15,4 @@ venv/
 
 # Veri dosyası repoya konmuyor, README'deki bağlantıdan indirilir
 aac_shelter_outcomes.csv
+aac_intakes.csv
